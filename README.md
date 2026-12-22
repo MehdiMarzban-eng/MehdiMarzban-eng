@@ -1,10 +1,5 @@
-- 👋 Hi, I’m @MehdiMarzban-eng
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Hi, I'm Mehdi Marzban
 
-<!---
-MehdiMarzban-eng/MehdiMarzban-eng is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a software developer and machine learning researcher based in Calgary, Canada.
+
+[Portfolio](https://mehdimarzban.com)
